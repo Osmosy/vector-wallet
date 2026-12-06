@@ -1,0 +1,31 @@
+# Собранное и распакованное — не в репозиторий
+build/
+dist/
+refs/
+keystore/
+
+# Бинарники и артефакты сборки
+*.apk
+*.aab
+*.idsig
+*.dex
+*.so
+*.jks
+*.keystore
+
+# Кошельки пользователя: приватные данные, в git не место
+*.swl
+*.swl-journal
+*.swt
+attachments/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ОС и редакторы
+.DS_Store
+*.swp
+*~
